@@ -266,3 +266,9 @@ hr { margin: 20px 0; border: 0; border-top: 1px solid var(--border); }
   .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .game-message p { font-size: 27px; }
 }
+
+/* ---- MODIFICATION (STATS 414 bonus): remove the second row of statistic blocks
+   (Pts / move, Play time, Win moves). Values still computed in JS, just not shown. ---- */
+.scores-container > .efficiency-container,
+.scores-container > .timer-container,
+.scores-container > .best-moves-container { display: none !important; }
