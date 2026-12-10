@@ -498,7 +498,7 @@
       'waterSort.restart': 'RESTART',
       'waterSort.share': 'I cleared level {n} of Water Sort 🧪 in {m} moves. Can you do better? {url}',
       'waterSort.stuck': 'No moves left — undo or restart',
-      'waterSort.tip': 'Tap a tube, then tap another to pour.<br>You can only pour onto the <b>same colour</b> or into an empty tube.<br>Every deal is verified solvable.',
+      'waterSort.tip': 'Separate the colors — select a tube, then tap where you want to pour.<br>You can only pour onto the <b>same color</b> or into an empty tube.',
       'waterSort.title': 'WATER SORT',
       'waterSort.undo': 'UNDO',
 
