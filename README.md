@@ -55,7 +55,7 @@ Version folders are labeled `v1`/`v2`, not original/modified, so players and the
 ## Reproducing the experiment
 
 1. **Host.** Push this repo to GitHub and turn on Pages (Settings → Pages → Deploy from branch → `main` / root).
-   The site is `https://<user>.github.io/stats414-bonus-playtest/`.
+   The site is `https://laylarain.github.io/stats414-bonus-playtest/`.
 2. **Generate materials.** `python3 tools/make_materials.py https://<user>.github.io/stats414-bonus-playtest`
 3. **AI A/B testing.** For each row of `data/ai_run_order.csv`, open a **new** Claude in Chrome chat (memory off,
    outside any Project), with the same model and effort setting for all 40 runs (a different model from the one that
