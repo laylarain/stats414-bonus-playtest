@@ -1,0 +1,72 @@
+# STATS 414 Bonus Project: AI Agents as Playtesters
+
+Can an LLM agent stand in for human A/B testers? Each of four open-source browser mini-games has an
+**original** and a **modified** version that differ in one design element. An LLM agent (Claude in Chrome)
+and six human players rate both versions on engagement, functionality and willingness to continue (1–10 each).
+
+## The four modifications
+
+| Game | Design element | Change in the modified version | Hypothesis |
+|---|---|---|---|
+| Water Sort | Instructions | Start-screen tip now leads with the objective: "Separate the colors — select a tube, then tap where you want to pour. You can only pour onto the **same color** or into an empty tube." (removed "Every deal is verified solvable.") | Objective-first instructions raise functionality/usability ratings |
+| Gem Match | Visual feedback | Matched gems shrink away and gems visibly fall / drop in, step by step through each cascade (original updates the board instantly) | Visible cascades raise engagement and willingness to continue |
+| 2048 | Interface (information density) | Second row of statistic blocks (Pts / move, Play time, Win moves) removed; Score, Best, Moves kept | A less cluttered HUD changes functionality/usability ratings |
+| Retroban (Sokoban) | Difficulty | Level 1 (Novoban #1) has one box and one goal removed: optimal solution 60 → 25 moves (verified with `tools/sokosolve.py`) | An easier first level raises willingness to continue |
+
+Everything else is identical between versions. The exact change for each game is one git commit; see
+`git log` or `git diff <baseline>..HEAD -- games/<game>`.
+
+## Repository layout
+
+```
+index.html                    landing page (links to all 8 versions)
+games/<game>/v1, v2           the two versions; which one is original is in version_key.json
+version_key.json              blinding key (seeded random, seed 414)
+tools/sokosolve.py            BFS solver used to verify Retroban difficulty
+tools/make_materials.py       generates player messages + AI session prompts for a given base URL
+study/assignment.csv          human counterbalancing (seed 20261211): 3 original-first / 3 modified-first per game
+study/player_messages.md      per-player instructions with links in assigned order
+protocol/ai_session_prompts.md  the 40 AI-tester prompts in randomized run order (seed 4140)
+data/human_ratings.csv        human scores (one row per player × game × version)
+data/ai_ratings.csv           AI scores (one row per trial)
+data/ai_run_order.csv         order the 40 AI sessions were run
+logs/                         conversation logs (game-modification agent and every AI tester session)
+analysis/                     analysis script and outputs
+```
+
+## Sources (pinned commits)
+
+- Water Sort — [mashukui/web-games](https://github.com/mashukui/web-games) @ `b718ed3`
+- Gem Match — [gamelabz/html5-game-match-3](https://github.com/gamelabz/html5-game-match-3) @ `54013e7`
+- 2048 — [Hanazar-Games/2048-Original](https://github.com/Hanazar-Games/2048-Original) @ `d562362`
+- Retroban — [607011/Retroban](https://github.com/607011/Retroban) @ `4769498`
+
+Original licenses are kept in each game folder.
+
+## Study harness (identical in both versions)
+
+A small script added to the top of every game page:
+- **Separates saved data for each version.** localStorage keys get a prefix from the page path, so a best score from one version never shows in the other.
+- **`?fresh` clears saved data.** Opening a page with `?fresh` clears that version's saved data, so every human play and AI trial starts from a clean state.
+- **Turns off service workers**, so players always get the current files.
+
+Version folders are labeled `v1`/`v2`, not original/modified, so players and the agent are blind to the condition.
+
+## Reproducing the experiment
+
+1. **Host.** Push this repo to GitHub and turn on Pages (Settings → Pages → Deploy from branch → `main` / root).
+   The site is `https://<user>.github.io/stats414-bonus-playtest/`.
+2. **Generate materials.** `python3 tools/make_materials.py https://<user>.github.io/stats414-bonus-playtest`
+3. **AI A/B testing.** For each row of `data/ai_run_order.csv`, open a **new** Claude in Chrome chat (memory off,
+   outside any Project), with the same model and effort setting for all 40 runs (a different model from the one that
+   modified the games). Paste the matching prompt from `protocol/ai_session_prompts.md` unchanged. Save the full
+   transcript to `logs/ai_sessions/<trial_id>.md` and copy the `SCORES:` line into `data/ai_ratings.csv`.
+4. **Human testing.** Send each of the six players their block from `study/player_messages.md`. Record their scores in
+   `data/human_ratings.csv`. Players must not have played either version before.
+5. **Analysis.** `python3 analysis/analyze.py` → summary tables and figures in `analysis/output/`.
+
+## AI use
+
+The game modifications, study harness and materials were produced with Claude (Opus 5.5, Claude app) in a session
+that was separate from every A/B-testing session; see `logs/modification_agent_log.md`. The A/B tester was Claude in
+Chrome running a different model and effort setting, with each trial in a fresh chat with no memory.
