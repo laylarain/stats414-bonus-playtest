@@ -55,21 +55,60 @@
     return set;
   }
 
-  function resolve() {
+  // ---- MODIFICATION (STATS 414 bonus): animated clears + falling gems so cascades are visible ----
+  const CLEAR_MS = 220, FALL_MS = 380, PAUSE_MS = 90;
+  let yOff = null, scl = null;          // per-cell pixel offset / scale used only while animating
+  function resetAnim() { yOff = grid.map(row => row.map(() => 0)); scl = grid.map(row => row.map(() => 1)); }
+  function tween(ms, step) {
+    return new Promise(done => {
+      const t0 = performance.now();
+      function frame(now) {
+        const t = Math.min(1, (now - t0) / ms);
+        step(t); draw();
+        if (t < 1) requestAnimationFrame(frame); else done();
+      }
+      requestAnimationFrame(frame);
+    });
+  }
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  function easeOutBounce(x) {
+    const n = 7.5625, d = 2.75;
+    if (x < 1 / d) return n * x * x;
+    if (x < 2 / d) return n * (x -= 1.5 / d) * x + 0.75;
+    if (x < 2.5 / d) return n * (x -= 2.25 / d) * x + 0.9375;
+    return n * (x -= 2.625 / d) * x + 0.984375;
+  }
+
+  async function resolve() {
     let combo = 0;
+    resetAnim();
     while (true) {
       const m = findMatches();
       if (m.size === 0) break;
       combo++;
-      m.forEach(k => { const [r, c] = k.split(',').map(Number); grid[r][c] = -1; });
+      const cells = [...m].map(k => k.split(',').map(Number));
       score += m.size * 10 * combo;
+      // 1) matched gems shrink away
+      await tween(CLEAR_MS, t => cells.forEach(([r, c]) => { scl[r][c] = 1 - t; }));
+      cells.forEach(([r, c]) => { grid[r][c] = -1; scl[r][c] = 1; });
+      // 2) gems above fall into the gaps, new gems drop in from above the board
+      const drop = grid.map(row => row.map(() => 0));
       for (let c = 0; c < N; c++) {
         const col = [];
-        for (let r = N - 1; r >= 0; r--) if (grid[r][c] !== -1) col.push(grid[r][c]);
-        while (col.length < N) col.push(rand());
-        for (let r = N - 1, i = 0; r >= 0; r--, i++) grid[r][c] = col[i];
+        for (let r = N - 1; r >= 0; r--) if (grid[r][c] !== -1) col.push({ v: grid[r][c], from: r });
+        const spawn = N - col.length;
+        let k = 0;
+        while (col.length < N) { col.push({ v: rand(), from: -1 - k }); k++; }
+        for (let r = N - 1, i = 0; r >= 0; r--, i++) { grid[r][c] = col[i].v; drop[r][c] = (r - col[i].from) * TILE; }
       }
+      await tween(FALL_MS, t => {
+        const e = easeOutBounce(t);
+        for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) yOff[r][c] = -drop[r][c] * (1 - e);
+      });
+      scoreEl.textContent = String(score);
+      await wait(PAUSE_MS);
     }
+    yOff = null; scl = null;
     scoreEl.textContent = String(score);
     if (score > best) { best = score; bestEl.textContent = String(best); try { localStorage.setItem(BEST_KEY, String(best)); } catch (e) {} }
   }
@@ -99,11 +138,13 @@
     }
     moves--; movesEl.textContent = String(moves);
     sel = null;
-    resolve();
-    busy = false;
-    if (moves <= 0 && findMatches().size === 0) messageEl.textContent = 'Out of moves! Press New Board.';
-    else messageEl.textContent = 'Nice! Cascades scored points.';
     draw();
+    resolve().then(() => {
+      busy = false;
+      if (moves <= 0 && findMatches().size === 0) messageEl.textContent = 'Out of moves! Press New Board.';
+      else messageEl.textContent = 'Nice! Cascades scored points.';
+      draw();
+    });
   }
 
   function draw() {
@@ -119,12 +160,19 @@
         }
         const v = grid[r][c];
         if (v < 0) continue;
-        ctx.save(); ctx.shadowBlur = 12; ctx.shadowColor = COLORS[v];
+        const oy = yOff ? yOff[r][c] : 0, s = scl ? scl[r][c] : 1;
+        if (s <= 0.01) continue;
+        ctx.save();
+        ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.clip();
+        ctx.translate(x + TILE / 2, y + oy + TILE / 2); ctx.scale(s, s); ctx.translate(-TILE / 2, -TILE / 2);
+        if (s < 1) { ctx.globalAlpha = 0.4 + 0.6 * s; }
+        ctx.save(); ctx.shadowBlur = s < 1 ? 28 : 12; ctx.shadowColor = s < 1 ? '#fff' : COLORS[v];
         ctx.fillStyle = COLORS[v];
-        roundRect(ctx, x + 6, y + 6, TILE - 12, TILE - 12, 10); ctx.fill();
+        roundRect(ctx, 6, 6, TILE - 12, TILE - 12, 10); ctx.fill();
         ctx.restore();
         ctx.fillStyle = 'rgba(255,255,255,0.35)';
-        roundRect(ctx, x + 11, y + 11, TILE - 22, (TILE - 22) / 2, 6); ctx.fill();
+        roundRect(ctx, 11, 11, TILE - 22, (TILE - 22) / 2, 6); ctx.fill();
+        ctx.restore();
       }
   }
 
