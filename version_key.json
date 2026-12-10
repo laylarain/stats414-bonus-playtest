@@ -1,0 +1,18 @@
+{
+  "water-sort": {
+    "v1": "original",
+    "v2": "modified"
+  },
+  "gem-match": {
+    "v1": "original",
+    "v2": "modified"
+  },
+  "2048": {
+    "v1": "modified",
+    "v2": "original"
+  },
+  "retroban": {
+    "v1": "modified",
+    "v2": "original"
+  }
+}
