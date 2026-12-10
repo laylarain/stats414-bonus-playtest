@@ -12,11 +12,13 @@ NAME = {'water-sort': 'Water Sort', 'gem-match': 'Gem Match', '2048': '2048', 'r
 PATH = {'water-sort': 'games/water-sort/{v}/water-sort/', 'gem-match': 'games/gem-match/{v}/',
         '2048': 'games/2048/{v}/', 'retroban': 'games/retroban/{v}/'}
 # How much to play before rating -- identical for humans and the AI agent, and for both versions.
+# Common stopping rule: stop when you finish the level/game OR reach 35 moves, whichever comes first.
+CAP = 35
 PLAY = {
-    'water-sort': 'Play until you clear level 1, or for about 40 pours if you get stuck.',
-    'gem-match': 'Play one full game (all 20 moves).',
-    '2048': 'Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.',
-    'retroban': 'Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.',
+    'water-sort': f'Play level 1 until you clear it or reach {CAP} moves (pours), whichever comes first.',
+    'gem-match': f'Play until the game ends or you reach {CAP} moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".',
+    '2048': f'Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach {CAP} moves, whichever comes first. Do not use the "Watch AI" button.',
+    'retroban': f'Play level 1 only (the level shown when the game starts) until you solve it or reach {CAP} moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.',
 }
 RUBRIC = """Rate this version on three scales from 1 (very poor) to 10 (excellent):
 1. Engagement: how engaging or fun the game was to play.
@@ -36,12 +38,15 @@ for p in sorted({r['player'] for r in assign}):
     rows = sorted([r for r in assign if r['player'] == p], key=lambda r: int(r['game_position']))
     out.append(f"\n---\n\n## {p}\n")
     out.append("Thanks for helping with my class project! You'll play 4 small browser games, each in two versions "
-               "(8 short plays, about 30-40 minutes total). Please play in exactly this order, on a laptop/desktop if you can. "
-               "After EACH version, before opening the next link, write down three scores from 1 (very poor) to 10 (excellent):\n"
+               "(8 short plays). Please play in exactly this order, on a laptop/desktop if you can. "
+               f"For every version, stop when you finish the level/game or reach {CAP} moves, whichever comes first "
+               "(use the move counter on screen). "
+               "After EACH version, before opening the next link, give three scores from 1 (very poor) to 10 (excellent):\n"
                "- Engagement: how engaging or fun it was\n"
                "- Functionality: how well it works and how easy it is to understand and use\n"
                "- Willingness to continue: how willing you'd be to keep playing\n"
-               "Plus one sentence on anything you liked or found confusing (optional).\n")
+               "- (Optional) Notes: anything you liked or found confusing\n\n"
+               f"You can reply with your scores in a message, or fill in the attached spreadsheet ({p}_ratings.csv) and send it back.\n")
     n = 1
     for r in rows:
         g = r['game']
@@ -52,6 +57,17 @@ for p in sorted({r['player'] for r in assign}):
         out.append("")
     out.append("\nPlease don't look up or discuss the games with other players until you're done. Thank you!\n")
 open('study/player_messages.md', 'w').write('\n'.join(out))
+import os
+os.makedirs('study/player_csvs', exist_ok=True)
+for p in sorted({r['player'] for r in assign}):
+    rows = sorted([r for r in assign if r['player'] == p], key=lambda r: int(r['game_position']))
+    with open(f'study/player_csvs/{p}_ratings.csv', 'w', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(['order', 'game', 'version', 'link', 'engagement_1to10', 'functionality_1to10', 'willingness_to_continue_1to10', 'notes_optional'])
+        n = 1
+        for r in rows:
+            for v in (r['play_first'], r['play_second']):
+                w.writerow([n, NAME[r['game']], f"version {v[-1]}", url(r['game'], v), '', '', '', '']); n += 1
 
 # ---------- AI tester prompts (one fresh session each) ----------
 PROMPT = """You are an independent playtester evaluating a browser mini-game for a user-experience study.

@@ -12,7 +12,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -38,7 +38,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -64,7 +64,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -90,7 +90,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -116,7 +116,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -142,7 +142,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -168,7 +168,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -194,7 +194,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -220,7 +220,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -246,7 +246,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -272,7 +272,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -298,7 +298,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -324,7 +324,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -350,7 +350,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -376,7 +376,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -402,7 +402,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -428,7 +428,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -454,7 +454,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -480,7 +480,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -506,7 +506,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -532,7 +532,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -558,7 +558,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -584,7 +584,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -610,7 +610,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -636,7 +636,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -662,7 +662,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -688,7 +688,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -714,7 +714,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -740,7 +740,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -766,7 +766,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -792,7 +792,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -818,7 +818,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play one full game (all 20 moves).
+Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -844,7 +844,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -870,7 +870,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -896,7 +896,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -922,7 +922,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -948,7 +948,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -974,7 +974,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play at least 60 moves, or until the game ends. Do not use the "Watch AI" button.
+Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -1000,7 +1000,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts). Play until you solve it, or for about 120 moves if you get stuck. Do not switch levels or collections.
+Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -1026,7 +1026,7 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
-Play the game yourself, making real moves, before you judge it. Play until you clear level 1, or for about 40 pours if you get stuck.
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:

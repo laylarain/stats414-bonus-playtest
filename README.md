@@ -52,6 +52,16 @@ A small script added to the top of every game page:
 
 Version folders are labeled `v1`/`v2`, not original/modified, so players and the agent are blind to the condition.
 
+## Play rules (identical for humans and the AI agent, both versions)
+
+Every play stops when the level/game is finished or after **35 moves**, whichever comes first.
+- Water Sort: level 1.
+- Gem Match: one game (20 moves); do not press "New Board".
+- 2048: classic 4×4 board only, no "Watch AI".
+- Retroban: Novoban level 1 only; do not view the solution.
+
+Note: the original Retroban level 1 needs at least 60 moves, so it cannot be solved within the 35-move cap. The modified version (25-move solution) can be.
+
 ## Reproducing the experiment
 
 1. **Host.** Push this repo to GitHub and turn on Pages (Settings → Pages → Deploy from branch → `main` / root).

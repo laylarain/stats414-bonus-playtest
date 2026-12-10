@@ -51,3 +51,17 @@ The agent read `Bonus_Project.docx` and the source of all four games, then repor
 3. Added an identical harness to both versions. It separates each version's saved data, adds `?fresh` to clear it, and turns off service workers. Renamed the folders to blind codes `v1`/`v2` (seeded random; the key is in `version_key.json`), so the URLs don't reveal which version is which.
 4. Checked all 8 versions in headless Chromium: no console errors, screenshots confirm each change, and the Gem Match animation was captured mid-cascade.
 5. Generated the counterbalanced human assignment (seed 20261211), the per-player messages, and 40 AI-tester prompts in a seeded random run order.
+
+## 5. User's follow-up: human-testing protocol changes (2026-12-10, 00:56 PT)
+
+The user asked for:
+- A cut-off of 35 moves for each game: finish the level or reach 35 moves, whichever comes first.
+- No time estimate in the player messages.
+- A simple CSV that players can fill in.
+- The "anything liked/confusing" sentence moved to its own bullet, labeled as an optional "Notes" item.
+- Extra rules: Retroban, do not look at the solution; 2048, classic 4×4 only and no Watch AI; Gem Match, do not generate a new board.
+
+**What the agent did:**
+- Applied the same rules to the human messages and to all 40 AI-tester prompts, so humans and the agent play under one protocol.
+- Generated a pre-filled CSV for each player (`study/player_csvs/P#_ratings.csv`).
+- Flagged a consequence of the cap: the original Retroban level 1 (60-move minimum) can't be solved within 35 moves.
