@@ -1,12 +1,12 @@
 player,participant_name,game,version_code,version_label,play_position,engagement,functionality,willingness_to_continue,total,notes
-P1,,gem-match,v2,modified,1,,,,,
-P1,,gem-match,v1,original,2,,,,,
-P1,,retroban,v1,modified,1,,,,,
-P1,,retroban,v2,original,2,,,,,
-P1,,water-sort,v1,original,1,,,,,
-P1,,water-sort,v2,modified,2,,,,,
-P1,,2048,v1,modified,1,,,,,
-P1,,2048,v2,original,2,,,,,
+P1,,gem-match,v2,modified,1,6,8,4,18,The colors are kinda hard to distinguish (blue vs green)
+P1,,gem-match,v1,original,2,6,6,5,17,"This was a little disorienting without the animations, but it seemed faster and because of that, I felt slightly more likely to continue playing"
+P1,,retroban,v1,modified,1,8,8,8,24,"Was confusing that the instructions didn't pop up immediately, but quite fun when I found the objectives"
+P1,,retroban,v2,original,2,9,8,9,26,You can't win that in 35 moves - I completed it in 60
+P1,,water-sort,v1,original,1,8,10,8,26,"I play these types of games a lot, so this seemed way easier than the Retroban or even Gem Match."
+P1,,water-sort,v2,modified,2,8,10,8,26,I didn't notice a single difference between this and version 1. Still got it in 7 moves.
+P1,,2048,v1,modified,1,9,8,9,26,Damnit I didn't want to stop at 35 moves.
+P1,,2048,v2,original,2,9,8,9,26,Didn't notice a difference here either
 P2,,gem-match,v2,modified,1,,,,,
 P2,,gem-match,v1,original,2,,,,,
 P2,,retroban,v2,original,1,,,,,
@@ -15,22 +15,22 @@ P2,,2048,v2,original,1,,,,,
 P2,,2048,v1,modified,2,,,,,
 P2,,water-sort,v1,original,1,,,,,
 P2,,water-sort,v2,modified,2,,,,,
-P3,,water-sort,v2,modified,1,,,,,
-P3,,water-sort,v1,original,2,,,,,
-P3,,gem-match,v1,original,1,,,,,
-P3,,gem-match,v2,modified,2,,,,,
-P3,,2048,v1,modified,1,,,,,
-P3,,2048,v2,original,2,,,,,
-P3,,retroban,v1,modified,1,,,,,
-P3,,retroban,v2,original,2,,,,,
-P4,,2048,v2,original,1,,,,,
-P4,,2048,v1,modified,2,,,,,
-P4,,water-sort,v1,original,1,,,,,
-P4,,water-sort,v2,modified,2,,,,,
-P4,,gem-match,v1,original,1,,,,,
-P4,,gem-match,v2,modified,2,,,,,
-P4,,retroban,v2,original,1,,,,,
-P4,,retroban,v1,modified,2,,,,,
+P3,,water-sort,v2,modified,1,8,9,9,26,I play this type of sorting game all the time :)
+P3,,water-sort,v1,original,2,8,9,9,26,Felt it was the same as the previous
+P3,,gem-match,v1,original,1,5,3,3,11,I couldn't tell why and where the colors shifted
+P3,,gem-match,v2,modified,2,7,6,6,19,The movement of the gems helped this game
+P3,,2048,v1,modified,1,2,1,2,5,What?!
+P3,,2048,v2,original,2,4,4,4,12,Not sure what or where the arrows are pointing
+P3,,retroban,v1,modified,1,2,4,2,8,Not a fan -
+P3,,retroban,v2,original,2,2,4,2,8,Still no clue how it works
+P4,,2048,v2,original,1,8,3,9,20,how tf do I play this
+P4,,2048,v1,modified,2,7,2,7,16,
+P4,,water-sort,v1,original,1,8,10,7,25,
+P4,,water-sort,v2,modified,2,6,10,7,23,
+P4,,gem-match,v1,original,1,3,10,3,16,
+P4,,gem-match,v2,modified,2,5,10,4,19,
+P4,,retroban,v2,original,1,9,10,9,28,
+P4,,retroban,v1,modified,2,3,10,3,16,
 P5,,2048,v1,modified,1,,,,,
 P5,,2048,v2,original,2,,,,,
 P5,,retroban,v1,modified,1,,,,,
@@ -39,11 +39,11 @@ P5,,water-sort,v2,modified,1,,,,,
 P5,,water-sort,v1,original,2,,,,,
 P5,,gem-match,v2,modified,1,,,,,
 P5,,gem-match,v1,original,2,,,,,
-P6,,gem-match,v1,original,1,,,,,
-P6,,gem-match,v2,modified,2,,,,,
-P6,,2048,v2,original,1,,,,,
-P6,,2048,v1,modified,2,,,,,
-P6,,water-sort,v2,modified,1,,,,,
-P6,,water-sort,v1,original,2,,,,,
-P6,,retroban,v2,original,1,,,,,
-P6,,retroban,v1,modified,2,,,,,
+P6,,gem-match,v1,original,1,8,8,8,24,
+P6,,gem-match,v2,modified,2,9,10,10,29,
+P6,,2048,v2,original,1,9,10,10,29,
+P6,,2048,v1,modified,2,9,10,10,29,
+P6,,water-sort,v2,modified,1,10,10,10,30,
+P6,,water-sort,v1,original,2,10,10,10,30,
+P6,,retroban,v2,original,1,8,8,7,23,
+P6,,retroban,v1,modified,2,9,8,10,27,
