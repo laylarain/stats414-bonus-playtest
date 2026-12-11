@@ -75,9 +75,24 @@ Note: the original Retroban level 1 needs at least 60 moves, so it cannot be sol
    - the only tools are the browser tools (`--tools ""`), so the agent can only play the game, not read its source.
    The script saves `logs/ai_sessions/<trial_id>.md` (readable transcript) and `raw/<trial_id>.jsonl` (full stream),
    and writes the scores, model, effort and date to `data/ai_ratings.csv`.
-4. **Human testing.** Send each of the six players their block from `study/player_messages.md`. Record their scores in
-   `data/human_ratings.csv`. Players must not have played either version before.
-5. **Analysis.** `python3 analysis/analyze.py` → summary tables and figures in `analysis/output/`.
+4. **Human testing.** Send each of the six players their block from `study/player_messages.md` (and their CSV from
+   `study/player_csvs/`). Put the returned CSVs in `data/human_raw/` as `P#_ratings_completed.csv`, then run
+   `python3 tools/import_human.py`. It fills `data/human_ratings.csv` and checks that each player followed their
+   assigned order. Players must not have played either version before.
+   Participant names are submitted only through the course Google Form; this public repo uses P1–P6.
+5. **Analysis.** `python3 analysis/analyze.py` (needs pandas, scipy, matplotlib) → `analysis/output/`
+   (`results_summary.md`, `effects.csv`, `fig1_effects.png`, `fig2_means.png`).
+
+## Deliverables checklist
+
+| Deliverable (Bonus_Project.docx) | Where |
+|---|---|
+| Source code: game versions | `games/` (one commit per modification) |
+| Source code: AI agent | `tools/run_ai_trials.py` (+ prompts in `protocol/`) |
+| Conversation logs (instructions + responses) | `logs/ai_sessions/` (40 trials), `logs/ai_pilot/`, `logs/modification_agent_log.md` |
+| All human and AI scores, player order | `data/human_ratings.csv`, `data/ai_ratings.csv` |
+| Short report | Submitted separately (PDF) |
+| Reproduction instructions | This README |
 
 ## AI use
 
