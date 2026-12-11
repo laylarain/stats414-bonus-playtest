@@ -91,7 +91,7 @@ Note: the original Retroban level 1 needs at least 60 moves, so it cannot be sol
 | Source code: AI agent | `tools/run_ai_trials.py` (+ prompts in `protocol/`) |
 | Conversation logs (instructions + responses) | `logs/ai_sessions/` (40 trials), `logs/ai_pilot/`, `logs/modification_agent_log.md` |
 | All human and AI scores, player order | `data/human_ratings.csv`, `data/ai_ratings.csv` |
-| Short report | `report/` (PDF and Word) |
+| Short report | Submitted separately (not in this repo) |
 | Reproduction instructions | This README |
 
 ## AI use
