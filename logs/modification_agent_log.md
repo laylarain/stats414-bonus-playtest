@@ -97,3 +97,7 @@ After the 40 AI trials were pushed (run by a separate Claude Code session that n
 - two figures.
 
 It was tested on made-up human data in a scratch copy only; no made-up data is in the repo.
+
+## 9. Final human data and report (2026-12-11, 11:32 PT)
+
+The user added P2 and P5. The agent imported all six files (each player's order was checked against `study/assignment.csv`; all matched), reran the analysis, and updated the report to n = 6. The report is exported to `report/`.
