@@ -86,3 +86,14 @@ In the pilot trial (retroban_v2_t2) the AI tester stopped after 11 of 35 moves, 
 - Added a required `PLAYED: moves=<n>; completed=<yes/no>` line to the reply. The runner records it in `data/ai_ratings.csv` (`moves_played`, `completed`) and flags early stops.
 - The stopping rule itself is the one the human players were given. Only the AI prompt's emphasis changed; the human instructions were already sent and are unchanged.
 - The pilot transcript under the old prompt is kept in `logs/ai_pilot/` for transparency and is excluded from the results.
+
+## 8. Analysis script (2026-12-11, ~00:05 PT)
+
+After the 40 AI trials were pushed (run by a separate Claude Code session that never opened the games or the version key), the agent wrote `analysis/analyze.py`. It produces:
+- means and SDs by rater × game × version × category;
+- modified − original effects (AI: Mann-Whitney / Welch; humans: paired Wilcoxon / t);
+- human–AI agreement (direction of effect, correlation of cell means) and human order effects;
+- data-quality notes and a sensitivity check that drops the two over-cap 2048 trials;
+- two figures.
+
+It was tested on made-up human data in a scratch copy only; no made-up data is in the repo.
