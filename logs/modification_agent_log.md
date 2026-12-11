@@ -65,3 +65,14 @@ The user asked for:
 - Applied the same rules to the human messages and to all 40 AI-tester prompts, so humans and the agent play under one protocol.
 - Generated a pre-filled CSV for each player (`study/player_csvs/P#_ratings.csv`).
 - Flagged a consequence of the cap: the original Retroban level 1 (60-move minimum) can't be solved within 35 moves.
+
+## 6. User's follow-up: automating the AI trials (2026-12-10, 22:36 PT)
+
+The user asked whether Claude Code or another method could run the AI tests without starting 40 chats by hand.
+
+**What the agent did:** wrote `tools/run_ai_trials.py`, which runs each trial as a separate Claude Code process (`claude -p --chrome`) driving the same Claude in Chrome extension. Each process:
+- starts in a brand-new empty temp folder, with session persistence off;
+- uses Sonnet at low effort (a different model and effort from the modifying agent, Opus 5.5);
+- has the browser as its only tool.
+
+The prompts are unchanged from `protocol/ai_session_prompts.md` (now also saved one per file in `protocol/ai_prompts/`). The agent writing the runner never sees or plays the games during A/B testing.

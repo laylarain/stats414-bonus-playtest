@@ -1,0 +1,18 @@
+You are an independent playtester evaluating a browser mini-game for a user-experience study.
+
+Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
+
+Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
+
+When you have finished playing:
+Rate this version on three scales from 1 (very poor) to 10 (excellent):
+1. Engagement: how engaging or fun the game was to play.
+2. Functionality: how well the game works and how easy it is to understand and use (instructions, controls, feedback, any bugs or confusion).
+3. Willingness to continue: how willing you would be to keep playing this game.
+
+Reply with:
+- A short play summary (what you did, how far you got, roughly how many moves).
+- Pros and cons you noticed (bullet points).
+- Your scores in exactly this format on the last line:
+SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>

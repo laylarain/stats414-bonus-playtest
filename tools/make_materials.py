@@ -3,7 +3,7 @@
 Usage:  python3 tools/make_materials.py https://<user>.github.io/stats414-bonus-playtest
 Outputs: study/player_messages.md, protocol/ai_session_prompts.md, data/ai_run_order.csv
 """
-import csv, json, random, sys
+import csv, json, os, random, sys
 
 BASE = sys.argv[1].rstrip('/')
 KEY = json.load(open('version_key.json'))
@@ -98,6 +98,9 @@ with open('data/ai_run_order.csv', 'w', newline='') as f:
     for i, (g, v, t) in enumerate(sessions, 1):
         tid = f"{g}_{v}_t{t}"
         w.writerow([i, tid, g, v, url(g, v)])
-        lines.append(f"\n---\n\n## Run {i}: {tid}\n\n```\n{PROMPT.format(url=url(g, v), play=PLAY[g], rubric=RUBRIC)}\n```\n")
+        prompt = PROMPT.format(url=url(g, v), play=PLAY[g], rubric=RUBRIC)
+        os.makedirs('protocol/ai_prompts', exist_ok=True)
+        open(f'protocol/ai_prompts/{tid}.txt', 'w').write(prompt)
+        lines.append(f"\n---\n\n## Run {i}: {tid}\n\n```\n{prompt}\n```\n")
 open('protocol/ai_session_prompts.md', 'w').write('\n'.join(lines))
 print('wrote study/player_messages.md, protocol/ai_session_prompts.md, data/ai_run_order.csv')

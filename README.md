@@ -67,10 +67,14 @@ Note: the original Retroban level 1 needs at least 60 moves, so it cannot be sol
 1. **Host.** Push this repo to GitHub and turn on Pages (Settings → Pages → Deploy from branch → `main` / root).
    The site is `https://laylarain.github.io/stats414-bonus-playtest/`.
 2. **Generate materials.** `python3 tools/make_materials.py https://<user>.github.io/stats414-bonus-playtest`
-3. **AI A/B testing.** For each row of `data/ai_run_order.csv`, open a **new** Claude in Chrome chat (memory off,
-   outside any Project), with the same model and effort setting for all 40 runs (a different model from the one that
-   modified the games). Paste the matching prompt from `protocol/ai_session_prompts.md` unchanged. Save the full
-   transcript to `logs/ai_sessions/<trial_id>.md` and copy the `SCORES:` line into `data/ai_ratings.csv`.
+3. **AI A/B testing.** On a Mac/PC with Chrome open and the Claude in Chrome extension signed in, run
+   `python3 tools/run_ai_trials.py --only 1` (pilot), then `caffeinate -i python3 tools/run_ai_trials.py`.
+   Each of the 40 trials (order: `data/ai_run_order.csv`, prompts: `protocol/ai_prompts/`) is a separate
+   `claude -p --chrome --model sonnet --effort low` process started in a new empty folder. That means:
+   - no memory, CLAUDE.md or session history;
+   - the only tools are the browser tools (`--tools ""`), so the agent can only play the game, not read its source.
+   The script saves `logs/ai_sessions/<trial_id>.md` (readable transcript) and `raw/<trial_id>.jsonl` (full stream),
+   and writes the scores, model, effort and date to `data/ai_ratings.csv`.
 4. **Human testing.** Send each of the six players their block from `study/player_messages.md`. Record their scores in
    `data/human_ratings.csv`. Players must not have played either version before.
 5. **Analysis.** `python3 analysis/analyze.py` → summary tables and figures in `analysis/output/`.
@@ -78,5 +82,5 @@ Note: the original Retroban level 1 needs at least 60 moves, so it cannot be sol
 ## AI use
 
 The game modifications, study harness and materials were produced with Claude (Opus 5.5, Claude app) in a session
-that was separate from every A/B-testing session; see `logs/modification_agent_log.md`. The A/B tester was Claude in
-Chrome running a different model and effort setting, with each trial in a fresh chat with no memory.
+that was separate from every A/B-testing session; see `logs/modification_agent_log.md`. The A/B tester was Claude Code driving the Claude in
+Chrome extension (Sonnet, low effort; the modifier was Opus 5.5), with each trial in a fresh process with no memory or file access.
