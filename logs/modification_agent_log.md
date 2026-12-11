@@ -76,3 +76,13 @@ The user asked whether Claude Code or another method could run the AI tests with
 - has the browser as its only tool.
 
 The prompts are unchanged from `protocol/ai_session_prompts.md` (now also saved one per file in `protocol/ai_prompts/`). The agent writing the runner never sees or plays the games during A/B testing.
+
+## 7. User's follow-up: AI tester stopping early (2026-12-10, 22:54 PT)
+
+In the pilot trial (retroban_v2_t2) the AI tester stopped after 11 of 35 moves, saying more play "would add little". The user asked for a prompt change so the agent keeps going until the level is complete or it has made 35 moves.
+
+**What the agent did:**
+- Added an explicit rule to every AI prompt: keep playing until (a) the level/game is complete or (b) 35 moves; don't stop early; if stuck, use the game's own Undo/Restart; count every move.
+- Added a required `PLAYED: moves=<n>; completed=<yes/no>` line to the reply. The runner records it in `data/ai_ratings.csv` (`moves_played`, `completed`) and flags early stops.
+- The stopping rule itself is the one the human players were given. Only the AI prompt's emphasis changed; the human instructions were already sent and are unchanged.
+- The pilot transcript under the old prompt is kept in `logs/ai_pilot/` for transparency and is excluded from the results.

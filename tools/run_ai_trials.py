@@ -25,6 +25,7 @@ MD = os.path.join(ROOT, 'logs', 'ai_sessions')
 RATINGS = os.path.join(ROOT, 'data', 'ai_ratings.csv')
 ORDER = os.path.join(ROOT, 'data', 'ai_run_order.csv')
 PROMPTS = os.path.join(ROOT, 'protocol', 'ai_prompts')
+PLAYED_RE = re.compile(r'PLAYED:\s*moves\s*=\s*(\d+)\s*;\s*completed\s*=\s*(yes|no)', re.I)
 SCORE_RE = re.compile(r'engagement\s*=\s*(\d+)\s*;\s*functionality\s*=\s*(\d+)\s*;\s*willingness_to_continue\s*=\s*(\d+)', re.I)
 
 
@@ -86,12 +87,19 @@ def to_markdown(tid, prompt, events, args, started, ended):
     return '\n'.join(out)
 
 
-def update_ratings(tid, scores, model, effort, date):
+def update_ratings(tid, scores, model, effort, date, played=None):
     rows = list(csv.DictReader(open(RATINGS)))
     fields = list(rows[0].keys())
+    for extra in ('moves_played', 'completed'):
+        if extra not in fields:
+            fields.insert(fields.index('log_file'), extra)
     for r in rows:
+        for extra in ('moves_played', 'completed'):
+            r.setdefault(extra, '')
         if r['trial_id'] == tid:
             r.update(model=model, effort=effort, date=date)
+            if played:
+                r.update(moves_played=played[0], completed=played[1].lower())
             if scores:
                 e, f, w = map(int, scores)
                 r.update(engagement=e, functionality=f, willingness_to_continue=w, total=e + f + w)
@@ -150,8 +158,15 @@ def main():
         init = next((e for e in events if e.get('type') == 'system' and e.get('subtype') == 'init'), {})
         final = next((e.get('result') or '' for e in reversed(events) if e.get('type') == 'result'), '')
         m = SCORE_RE.search(final)
-        update_ratings(tid, m.groups() if m else None, init.get('model', args.model), args.effort, started[:10])
+        pl = PLAYED_RE.search(final)
+        update_ratings(tid, m.groups() if m else None, init.get('model', args.model), args.effort, started[:10],
+                       pl.groups() if pl else None)
         print(f'     scores: {m.groups() if m else "NOT FOUND - check " + os.path.relpath(raw_path, ROOT)}', flush=True)
+        if pl:
+            flag = '' if (pl.group(2).lower() == 'yes' or int(pl.group(1)) >= 35) else '   <-- STOPPED EARLY'
+            print(f'     played: moves={pl.group(1)} completed={pl.group(2)}{flag}', flush=True)
+        else:
+            print('     played: NOT REPORTED', flush=True)
         time.sleep(3)
 
 

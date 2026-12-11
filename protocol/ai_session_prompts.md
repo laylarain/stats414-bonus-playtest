@@ -13,6 +13,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -24,6 +27,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -39,6 +43,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -50,6 +57,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -65,6 +73,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -76,6 +87,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -91,6 +103,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -102,6 +117,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -117,6 +133,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -128,6 +147,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -143,6 +163,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -154,6 +177,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -169,6 +193,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -180,6 +207,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -195,6 +223,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -206,6 +237,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -221,6 +253,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -232,6 +267,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -247,6 +283,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -258,6 +297,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -273,6 +313,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -284,6 +327,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -299,6 +343,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -310,6 +357,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -325,6 +373,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -336,6 +387,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -351,6 +403,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -362,6 +417,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -377,6 +433,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -388,6 +447,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -403,6 +463,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -414,6 +477,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -429,6 +493,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -440,6 +507,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -455,6 +523,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -466,6 +537,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -481,6 +553,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -492,6 +567,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -507,6 +583,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -518,6 +597,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -533,6 +613,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -544,6 +627,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -559,6 +643,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -570,6 +657,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -585,6 +673,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -596,6 +687,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -611,6 +703,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -622,6 +717,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -637,6 +733,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -648,6 +747,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -663,6 +763,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -674,6 +777,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -689,6 +793,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -700,6 +807,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -715,6 +823,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -726,6 +837,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -741,6 +853,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -752,6 +867,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -767,6 +883,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -778,6 +897,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -793,6 +913,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -804,6 +927,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -819,6 +943,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/gem-match/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play until the game ends or you reach 35 moves, whichever comes first (the game gives 20 moves, so it will end first). Do not press "New Board".
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -830,6 +957,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -845,6 +973,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -856,6 +987,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -871,6 +1003,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -882,6 +1017,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -897,6 +1033,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -908,6 +1047,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -923,6 +1063,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -934,6 +1077,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -949,6 +1093,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v1/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -960,6 +1107,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -975,6 +1123,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/2048/v2/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play only the classic 4x4 board (the default; do not switch board sizes). Play until the game ends or you reach 35 moves, whichever comes first. Do not use the "Watch AI" button.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -986,6 +1137,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -1001,6 +1153,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/retroban/v1/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 only (the level shown when the game starts) until you solve it or reach 35 moves, whichever comes first. Do not look at or use the solution (do not press "S" or "Show solution"), and do not switch levels or collections.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -1012,6 +1167,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
@@ -1027,6 +1183,9 @@ You are an independent playtester evaluating a browser mini-game for a user-expe
 Open this page in the browser: https://laylarain.github.io/stats414-bonus-playtest/games/water-sort/v2/water-sort/?fresh
 
 Play the game yourself, making real moves, before you judge it. Play level 1 until you clear it or reach 35 moves (pours), whichever comes first.
+
+You must keep playing until one of these two things happens: (a) you complete the level/game, or (b) you have made 35 moves. Do not stop earlier, even if you get stuck, think you have seen enough, or think more moves would add little. If you get stuck, keep trying different moves (you may use the game's own Undo or Restart if it has them). Count every move you make (each step, pour, swap or slide counts as one; undoing or restarting does not reset your count), and keep a running count as you play.
+
 Base your judgment only on what you see and experience while playing. Do not read the page source, do not visit any other website or repository, and do not look for other versions of the game.
 
 When you have finished playing:
@@ -1038,6 +1197,7 @@ Rate this version on three scales from 1 (very poor) to 10 (excellent):
 Reply with:
 - A short play summary (what you did, how far you got, roughly how many moves).
 - Pros and cons you noticed (bullet points).
+- On the second-to-last line, exactly: PLAYED: moves=<number of moves you made>; completed=<yes/no>
 - Your scores in exactly this format on the last line:
 SCORES: engagement=<1-10>; functionality=<1-10>; willingness_to_continue=<1-10>
 ```
